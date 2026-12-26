@@ -10,7 +10,7 @@
 
 <br>
 
-[![Baixar e Instalar](https://img.shields.io/badge/⬇_BAIXAR_E_INSTALAR_BANCA_DA_FAMÍLIA-v1.0.0-2ea44f?style=for-the-badge)](https://github.com/rogelioreis/banca-da-familia/releases/latest/download/Instalar_Banca_da_Familia.bat)
+[![Baixar e Instalar](https://img.shields.io/badge/⬇_BAIXAR_E_INSTALAR_BANCA_DA_FAMÍLIA-latest-2ea44f?style=for-the-badge)](https://github.com/rogelioreis/banca-da-familia/releases/latest/download/Instalar_Banca_da_Familia.bat)
 
 *Instalação automática com atalhos na Área de Trabalho e atualização via GitHub Releases*
 
@@ -24,12 +24,12 @@
 2. Dê **clique duplo** no arquivo baixado.
    > Se o Windows exibir a tela azul *"O Windows protegeu o seu computador"*, clique em **Mais informações → Executar assim mesmo**.
 3. O instalador configura automaticamente:
-   - Pasta do app em `%LocalAppData%\BancaDaFamilia\` (e `data\` preservada em atualizações)
+   - Pasta do app em `%LocalAppData%\BancaDaFamilia\` (com `data\` e `exports\` preservados nas atualizações)
    - Atalho **`Banca da Familia`** na Área de Trabalho (uso diário)
    - Atalho **`Atualizar Banca da Familia`** na Área de Trabalho (baixa a release mais recente e faz backup do banco)
    - Primeira abertura do sistema pronta para uso
 
-> **Banco de dados inicial (`.db`):** arquivos em `data/*.db` não vão para o Git por segurança. Na primeira instalação no PC do seu pai, copie o `.db` atualizado com os fechamentos anteriores para `%LocalAppData%\BancaDaFamilia\data\` com o aplicativo fechado.
+> **Banco de dados inicial (`.db`):** arquivos em `data/*.db` não vão para o Git por segurança. Na primeira instalação em um novo computador, copie o `.db` atualizado com os fechamentos anteriores para `%LocalAppData%\BancaDaFamilia\data\` com o aplicativo fechado.
 
 ---
 
@@ -63,7 +63,7 @@
 ## 🔄 Como atualizar no dia a dia
 
 1. Quando sair uma nova versão (ex.: `v1.0.1`), dê **clique duplo** em **`Atualizar Banca da Familia`** na Área de Trabalho.
-2. O script encerra o executável se estiver aberto, salva backup do `.db`, baixa o novo `BancaDaFamilia.exe` da release e reabre o sistema.
+2. O script encerra o executável se estiver aberto, salva backup do `.db`, baixa e extrai o pacote **`BancaDaFamilia-win64.zip`** da release preservando seus dados e reabre o sistema.
 
 ---
 
@@ -71,7 +71,7 @@
 
 - **Interface & gráficos:** Streamlit + Plotly
 - **Persistência:** SQLite local (`data/*.db`)
-- **Empacotamento & distribuição:** PyInstaller (`build_exe.ps1`), GitHub Releases, `atualizar.ps1` e `Instalar_Banca_da_Familia.bat`
+- **Empacotamento & distribuição:** PyInstaller (`build_exe.ps1` em `--onedir`), GitHub Releases (`BancaDaFamilia-win64.zip`), `atualizar.ps1` e `Instalar_Banca_da_Familia.bat`
 
 ### Rodar em desenvolvimento
 
@@ -80,3 +80,4 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 streamlit run app.py
+```
