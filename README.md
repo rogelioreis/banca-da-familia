@@ -4,7 +4,7 @@
 
 **Gestão de caixa, balança, despesas, acertos e relatórios para feiras livres e peixaria**
 
-[![Versão](https://img.shields.io/badge/release-v1.0.1-1f6feb?style=for-the-badge)](https://github.com/rogelioreis/banca-da-familia/releases/latest)
+[![Versão](https://img.shields.io/badge/release-v1.0.2-1f6feb?style=for-the-badge)](https://github.com/rogelioreis/banca-da-familia/releases/latest)
 [![Plataforma](https://img.shields.io/badge/Windows-10%20%7C%2011-0ea5e9?style=for-the-badge)](https://github.com/rogelioreis/banca-da-familia/releases/latest)
 [![Stack](https://img.shields.io/badge/Streamlit%20%2B%20Plotly%20%2B%20SQLite-local-334155?style=for-the-badge)](#arquitetura-e-stack)
 
