@@ -36,13 +36,6 @@ Get-ChildItem -Path $tmpExt -Force | Where-Object { $_.Name -notin @("data", "ex
     Copy-Item $_.FullName -Destination $InstallDir -Recurse -Force
 }
 
-# Se o ZIP trouxer um banco inicial e ainda não existir banca_da_familia.db local, copia uma vez
-$zipDb = Join-Path $tmpExt "data\banca_da_familia.db"
-$localDb = Join-Path $DataDir "banca_da_familia.db"
-if ((-not (Test-Path $localDb)) -and (Test-Path $zipDb)) {
-    Copy-Item $zipDb -Destination $localDb -Force
-}
-
 Get-ChildItem -Path $InstallDir -Recurse -File -ErrorAction SilentlyContinue | Unblock-File -ErrorAction SilentlyContinue
 
 Remove-Item $tmpZip -Force -ErrorAction SilentlyContinue

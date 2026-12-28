@@ -5,6 +5,9 @@ build/
 dist/
 *.spec
 _build_guard/
+*.db
+*.db-wal
+*.db-shm
 data/*.db
 data/*.db-wal
 data/*.db-shm
@@ -15,4 +18,5 @@ exports/*.html
 exports/*.pdf
 exports/_backup_*/
 exports/pre_build_*/
+BancaDaFamilia-win64.zip
 .DS_Store
