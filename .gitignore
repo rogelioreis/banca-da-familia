@@ -20,3 +20,4 @@ exports/_backup_*/
 exports/pre_build_*/
 BancaDaFamilia-win64.zip
 .DS_Store
+data/*.bak*
